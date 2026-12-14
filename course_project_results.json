@@ -1,0 +1,165 @@
+{
+  "topic": "Исследование поведения покупателей в онлайн-магазинах",
+  "dataset_rows": {
+    "uci_raw": 541909,
+    "uci_clean": 536641,
+    "sales": 524878,
+    "xml": 18,
+    "json": 194,
+    "reviews": 23486
+  },
+  "sales": {
+    "orders": 19960,
+    "customers": 4338,
+    "products": 3922,
+    "countries": 38,
+    "revenue_gbp": 10642110.804000001,
+    "units": 5572420.0
+  },
+  "rfm": {
+    "best_k": 2,
+    "silhouette": 0.4256104081837158,
+    "clusters": [
+      {
+        "cluster": 0,
+        "Customers": 2672,
+        "Median_Recency": 96.0,
+        "Median_Frequency": 1.0,
+        "Median_Monetary": 363.08,
+        "Average_Monetary": 495.59
+      },
+      {
+        "cluster": 1,
+        "Customers": 1666,
+        "Median_Recency": 16.0,
+        "Median_Frequency": 6.0,
+        "Median_Monetary": 2061.08,
+        "Average_Monetary": 4539.6
+      }
+    ]
+  },
+  "association_pairs": [
+    {
+      "Товар A": "JUMBO SHOPPER VINTAGE RED PAISLEY",
+      "Товар B": "JUMBO STORAGE BAG SUKI",
+      "Совместных заказов": 524,
+      "Support": 0.026,
+      "Confidence A→B": 0.446,
+      "Lift": 7.518
+    },
+    {
+      "Товар A": "LUNCH BAG CARS BLUE",
+      "Товар B": "LUNCH BAG SPACEBOY DESIGN ",
+      "Совместных заказов": 483,
+      "Support": 0.024,
+      "Confidence A→B": 0.42,
+      "Lift": 7.246
+    },
+    {
+      "Товар A": "JAM MAKING SET PRINTED",
+      "Товар B": "JAM MAKING SET WITH JARS",
+      "Совместных заказов": 472,
+      "Support": 0.024,
+      "Confidence A→B": 0.406,
+      "Lift": 7.162
+    },
+    {
+      "Товар A": "JUMBO BAG PINK POLKADOT",
+      "Товар B": "JUMBO STORAGE BAG SUKI",
+      "Совместных заказов": 515,
+      "Support": 0.026,
+      "Confidence A→B": 0.423,
+      "Lift": 7.128
+    },
+    {
+      "Товар A": "LUNCH BAG  BLACK SKULL.",
+      "Товар B": "LUNCH BAG CARS BLUE",
+      "Совместных заказов": 522,
+      "Support": 0.026,
+      "Confidence A→B": 0.41,
+      "Lift": 7.117
+    },
+    {
+      "Товар A": "LUNCH BAG  BLACK SKULL.",
+      "Товар B": "LUNCH BAG SPACEBOY DESIGN ",
+      "Совместных заказов": 512,
+      "Support": 0.026,
+      "Confidence A→B": 0.402,
+      "Lift": 6.939
+    },
+    {
+      "Товар A": "JUMBO BAG PINK POLKADOT",
+      "Товар B": "JUMBO SHOPPER VINTAGE RED PAISLEY",
+      "Совместных заказов": 468,
+      "Support": 0.023,
+      "Confidence A→B": 0.384,
+      "Lift": 6.527
+    },
+    {
+      "Товар A": "JUMBO BAG PINK POLKADOT",
+      "Товар B": "JUMBO BAG RED RETROSPOT",
+      "Совместных заказов": 825,
+      "Support": 0.041,
+      "Confidence A→B": 0.677,
+      "Lift": 6.472
+    },
+    {
+      "Товар A": "LUNCH BAG  BLACK SKULL.",
+      "Товар B": "LUNCH BAG RED RETROSPOT",
+      "Совместных заказов": 641,
+      "Support": 0.032,
+      "Confidence A→B": 0.504,
+      "Lift": 6.426
+    },
+    {
+      "Товар A": "LUNCH BAG RED RETROSPOT",
+      "Товар B": "LUNCH BAG SPACEBOY DESIGN ",
+      "Совместных заказов": 560,
+      "Support": 0.028,
+      "Confidence A→B": 0.358,
+      "Lift": 6.177
+    }
+  ],
+  "review_model_metrics": [
+    {
+      "Модель": "Базовая модель",
+      "Accuracy": 0.819,
+      "Precision": 0.819,
+      "Recall": 1.0,
+      "F1": 0.9,
+      "Время обучения, сек": 0.001
+    },
+    {
+      "Модель": "TF-IDF + LogisticRegression",
+      "Accuracy": 0.88,
+      "Precision": 0.965,
+      "Recall": 0.885,
+      "F1": 0.924,
+      "Время обучения, сек": 2.145
+    }
+  ],
+  "dummyjson_spearman_price_rating": -0.051041955547914596,
+  "pandas_sql_results_match": true,
+  "runtime_seconds": {
+    "UCI Online Retail": 91.32836951600001,
+    "WooCommerce XML": 0.608734190000007,
+    "DummyJSON API": 0.2220354589999829,
+    "Отзывы Kaggle": 0.7643194530000414,
+    "cleaning": 2.0994563909999897,
+    "vectorization": 3.6961261010000044,
+    "etl_sqlite": 30.670004993999953,
+    "rfm_kmeans": 0.6150016999999934,
+    "association_analysis": 1.5095933540000033,
+    "text_models_fit": 2.146,
+    "pandas_groupby_mean": 0.05230169820000583,
+    "sqlite_groupby_mean": 0.33247384820000436
+  },
+  "dashboard": {
+    "views": 7,
+    "filters": [
+      "Country",
+      "Revenue / Units"
+    ],
+    "html_export": "dashboard_for_presentation.html"
+  }
+}
